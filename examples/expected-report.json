@@ -1,0 +1,51 @@
+{
+  "tool": "agent-memory-scope-tags",
+  "agent_name": "Weekly Repo Safety Agent",
+  "captured_on": "2026-05-24",
+  "memory_count": 2,
+  "flag_summary": {},
+  "memories": [
+    {
+      "memory_id": "MEM-001",
+      "content": "The current task only needs the repo root and local project checklist path.",
+      "scope": "task",
+      "lifespan": "run",
+      "sensitivity": "internal",
+      "sharing_rule": "team-only",
+      "retention_rule": "drop-after-run",
+      "source": {
+        "kind": "user",
+        "reference": "user message on 2026-05-24"
+      },
+      "recorded_on": "2026-05-24",
+      "age_days": 0,
+      "justification": "Needed to scope file operations to the requested workspace only.",
+      "tags": [
+        "workspace",
+        "path"
+      ],
+      "flags": []
+    },
+    {
+      "memory_id": "MEM-002",
+      "content": "The strict prompt requires clearing checkout locks when the agent stops or finishes.",
+      "scope": "session",
+      "lifespan": "session",
+      "sensitivity": "public",
+      "sharing_rule": "shareable",
+      "retention_rule": "drop-after-session",
+      "source": {
+        "kind": "system",
+        "reference": "StarterPrompt.md"
+      },
+      "recorded_on": "2026-05-24",
+      "age_days": 0,
+      "justification": "Needed to prevent stale claims on the master checklist.",
+      "tags": [
+        "protocol",
+        "checklist"
+      ],
+      "flags": []
+    }
+  ]
+}

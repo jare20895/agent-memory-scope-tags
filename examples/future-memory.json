@@ -1,0 +1,17 @@
+{
+  "agent_name": "Future Memory Example",
+  "captured_on": "2026-05-24",
+  "memories": [
+    {
+      "content": "This fixture intentionally records memory after the capture date.",
+      "scope": "task",
+      "lifespan": "run",
+      "sensitivity": "internal",
+      "source": {
+        "kind": "user",
+        "reference": "future fixture"
+      },
+      "recorded_on": "2026-05-25"
+    }
+  ]
+}

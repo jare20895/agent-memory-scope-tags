@@ -1,0 +1,24 @@
+agent_name: Weekly Repo Safety Agent
+captured_on: 2026-05-24
+memories:
+  - content: A derived organization-wide summary contains confidential notes that a reviewer may want to persist.
+    scope: org
+    lifespan: durable
+    sensitivity: confidential
+    source:
+      kind: derived
+      reference: merged reviewer notes
+    recorded_on: 2026-05-20
+    tags:
+      - summary
+      - review
+  - content: A restricted tool output includes redaction markers that should not be shared.
+    scope: project
+    lifespan: session
+    sensitivity: restricted
+    source:
+      kind: tool
+      reference: local redaction check
+    recorded_on: 2026-05-21
+    tags:
+      - redaction

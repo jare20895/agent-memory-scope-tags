@@ -1,0 +1,11 @@
+agent_name: Invalid Memory Example
+captured_on: 2026-05-24
+memories:
+  - content: This fixture uses an invalid scope value.
+    scope: global
+    lifespan: run
+    sensitivity: internal
+    source:
+      kind: user
+      reference: test
+    recorded_on: 2026-05-24
